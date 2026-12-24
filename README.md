@@ -18,6 +18,10 @@ bash replay13.sh .. ../replay_out
 
 The replay uses 102,740 stored interactive trajectories (1,027,400 nominal clicks) and compares with the included reference CSV outputs. The source includes an optional full CPU prediction route involving external assets. The author reports independently completing and passing that route; this publication session did not rerun models or independently authenticate the additional fresh-run logs. The archived measured-data verification does not establish GPU latency or native logits.
 
+## Verified upstream access
+
+On 2026-12-24 the direct public tree was anonymously cloned and checked. All 13 pinned primary input files and both pinned source archives were retrieved anonymously; their complete SHA-256 digests matched the frozen values. See the [upstream access and license verification](UPSTREAM_ACCESS_VERIFICATION.md) for exact URLs, sizes, digests, the RClicks fallback and limitations. No model inference is needed to reproduce the principal analysis.
+
 ## Scope and data rights
 
 - `github/`: original project code under MIT; third-party input sources, notices, pinned hashes and restoration instructions in `data_manifests/ASSET_PROVENANCE.md`.
