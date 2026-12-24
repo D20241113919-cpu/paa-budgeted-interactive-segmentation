@@ -1,0 +1,14 @@
+{
+  "scope": "Settings of the verified primary CPU scientific matrix. Matching settings do not guarantee numerical parity on different libraries or machines.",
+  "device": "cpu",
+  "continuous_nominal_clicks": 10,
+  "observed_starts_per_frame": 5,
+  "model_reference": {
+    "sam2-tiny": {"threads": 3, "inference_batch": 8},
+    "sam2-small": {"threads": 2, "inference_batch": 8},
+    "simpleclick": {"threads": 2, "inference_batch": 1},
+    "ritm": {"threads": 2, "inference_batch": 1}
+  },
+  "profile_controls": "Separately instrumented cold/warm cost benchmarks have their own frozen 30-photo setup. Do not use this throughput batch setup as the cache-timing case definition.",
+  "native_archive_controls": "Native runner keeps the fixed benchmark plan and records all original predictor outputs losslessly. Prior mask-only results are not made native-complete by these settings."
+}

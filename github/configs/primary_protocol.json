@@ -1,0 +1,59 @@
+{
+  "fixed_rounds": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "actual_paths_to": 10,
+  "primary_models": [
+    "sam2-tiny",
+    "sam2-small",
+    "simpleclick",
+    "ritm"
+  ],
+  "primary_datasets": [
+    "original_coco",
+    "reserved_coco",
+    "davis",
+    "berkeley",
+    "grabcut"
+  ],
+  "primary_policies": [
+    "P1",
+    "P2",
+    "P3"
+  ],
+  "stochastic_seeds": [
+    0,
+    103,
+    1201,
+    88433,
+    20261217
+  ],
+  "practical_selection_regret_iou": 0.01,
+  "pilot_pairs": "same image/start/correction seed; heterogeneous actual correction points are preserved",
+  "pilot_separation": "leave target dataset/source family out",
+  "optional": [
+    "P4",
+    "focalclick",
+    "tetris"
+  ],
+  "comparison_caps": [
+    "nominal paired trajectories",
+    "measured compute time"
+  ],
+  "stopping": "Perfect or no unclicked error pixel is logged; terminal prediction carries forward.",
+  "withdrawn_models": {
+    "sam2-large": {
+      "reason": "owner requested no added model because storage is constrained",
+      "scope_change_utc": "2026-12-17T00:13:17.810965+00:00",
+      "smoke_frames_preserved": 5,
+      "incomplete_formal_prefix_saved": 6,
+      "planned_frames_before_withdrawal": 467,
+      "include_in_paper": false,
+      "do_not_continue": true
+    }
+  }
+}
