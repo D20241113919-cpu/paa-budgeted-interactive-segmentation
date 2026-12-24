@@ -2,15 +2,15 @@
 
 **Public reproducibility snapshot v13 (0.13.0).**
 
-Download and unpack `PAA_Reproducibility_v13.zip`. The archive contains the full source implementation, the fixed 467-record four-model main numerical panel, all nine principal reference CSV files and twelve figure files. It contains neither the manuscript nor editor correspondence.
+Clone or download the repository. The directly accessible repository tree contains the full source implementation, the fixed 467-record four-model main numerical panel, all nine principal reference CSV files and twelve figure files. It contains neither the manuscript nor editor correspondence.
 
 ## Reproduce the principal analysis (no inference)
 
 Use Python 3.12 and a fresh output path:
 
 ```bash
-unzip PAA_Reproducibility_v13.zip
-cd PAA_Reproducibility_v13/github
+git clone https://github.com/D20241113919-cpu/paa-budgeted-interactive-segmentation.git
+cd paa-budgeted-interactive-segmentation/github
 python -m pip install -r requirements-replay.txt
 python -m unittest discover -s tests -v
 bash replay13.sh .. ../replay_out
