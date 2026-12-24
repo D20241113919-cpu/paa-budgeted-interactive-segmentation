@@ -1,0 +1,13 @@
+name: paa-budgeted-interactive-segmentation
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - curl
+  - git
+  - unzip
+  - pip:
+      - -r requirements.txt
+# Install the matching PyTorch and torchvision CPU/CUDA builds separately.
+

@@ -1,0 +1,8 @@
+-r requirements-replay.txt
+transformers==4.57.3
+safetensors>=0.5,<1
+timm==0.9.16
+easydict==1.13
+opencv-python-headless>=4.9
+# Install a device-specific torch + torchvision pair from pytorch.org separately.
+

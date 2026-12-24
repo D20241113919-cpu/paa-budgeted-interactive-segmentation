@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+inputs/
+source/
+deps/
+weights/
+results/
+fresh*/
+*.npz
+*.npy
+*.zip
+*.csv
+*.log
+frozen_panel.json
+data_manifests/frozen_panel.json
+data_manifests/timing_panel.json

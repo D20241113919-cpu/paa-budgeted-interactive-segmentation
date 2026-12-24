@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: 'If you use this code, cite the associated methods manuscript and the original benchmark/model providers.'
+title: 'Sampling Precision and Model Choice in Budgeted Interactive Segmentation'
+authors:
+  - family-names: Xiong
+    given-names: Zizheng
+    orcid: 'https://orcid.org/0009-0002-0595-5626'
+    affiliation: Universiti Pendidikan Sultan Idris
+version: 0.13.0-draft
+license: MIT
+
